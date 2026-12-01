@@ -60,6 +60,8 @@ markdown_extensions:
       generic: true
   - toc:
       permalink: true
+      slugify: !!python/name:markdown.extensions.toc.slugify_unicode
+
 
 # 外部アセット
 extra_javascript:
